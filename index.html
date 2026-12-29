@@ -3,23 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kavya Raigandhi — Business Analyst &amp; Product Associate | Live Proof-of-Work</title>
-  <meta name="description" content="Interactive Business Analyst &amp; Product Associate proof-of-work portfolio for Kavya Raigandhi (3.5 yrs, Mumbai): AWS EIVR call-flow architecture (-70% wait time, 92%+ success), sanitized BRDs, Jira user stories, and UAT test matrices." />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230F5C5C'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-size='18' fill='%23FAF8F4'%3EK%3C/text%3E%3C/svg%3E" />
+  <title>Kavya Raigandhi — Business Analyst Proof-of-Work</title>
+  <meta name="description" content="Interactive Business Analyst and Product Associate proof-of-work brief for Kavya Raigandhi (3.5 years, Mumbai): AWS EIVR call-flow redesign (-70% wait time, 92%+ call success), sanitized BRDs, Jira user stories, and UAT matrices." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230F5C5C'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='sans-serif' font-weight='600' font-size='16' fill='%23FDFBF7'%3EK%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Personalized Employer Context Bar -->
-  <div class="context-banner" id="context-banner">
+  <!-- Quiet Employer Specification Strip -->
+  <div class="context-strip" id="context-strip">
     <div class="container context-inner">
-      <div class="context-label">
-        <span class="context-tag" id="context-tag">Mumbai BA Proof-of-Work</span>
-        <span class="context-company" id="context-company">Kavya Raigandhi · Immediate Joiner (&le;15 Days)</span>
+      <div class="context-left">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span class="context-company" id="context-company">Mumbai Business Analyst brief · Immediate joiner (&le;15 days)</span>
       </div>
-      <div class="context-meta" id="context-meta">3.5 Yrs · Cloud Payments, IVR, HealthTech, HR Tech &amp; Agile Scrum</div>
+      <div class="context-meta" id="context-meta">3.5 years · Cloud payments, IVR, HealthTech, HR tech, Agile Scrum</div>
     </div>
   </div>
 
@@ -28,107 +28,154 @@
     <div class="container nav-inner">
       <a href="#top" class="brand">
         <span class="brand-name">Kavya Raigandhi</span>
-        <span class="brand-role">Business Analyst &amp; Product Associate</span>
+        <span class="brand-role">Business Analyst · Mumbai</span>
       </a>
+
       <nav class="nav-links" aria-label="Primary navigation">
-        <a href="#simulator">IVR Flow Study</a>
-        <a href="#case-studies">Case Studies</a>
-        <a href="#deliverables">Real Deliverables</a>
+        <a href="#flow-study">Flow study</a>
+        <a href="#case-studies">Case studies</a>
+        <a href="#deliverables">Deliverables</a>
         <a href="#credentials">Credentials</a>
+        <a class="nav-contact" href="mailto:raigandhikavya1210@gmail.com?subject=Business%20Analyst%20Conversation%20—%20Kavya%20Raigandhi">Email</a>
       </nav>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation menu">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="4" y1="7" x2="20" y2="7"></line>
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="17" x2="20" y2="17"></line>
+        </svg>
+        <span>Menu</span>
+      </button>
     </div>
+
+    <nav class="mobile-menu hidden" id="mobile-menu" aria-label="Mobile navigation">
+      <div class="container mobile-menu-inner">
+        <a href="#flow-study">Flow study</a>
+        <a href="#case-studies">Case studies</a>
+        <a href="#deliverables">Deliverables</a>
+        <a href="#credentials">Credentials</a>
+        <a href="mailto:raigandhikavya1210@gmail.com?subject=Business%20Analyst%20Conversation%20—%20Kavya%20Raigandhi">Email Kavya</a>
+      </div>
+    </nav>
   </header>
 
   <main id="top">
-    <!-- Hero -->
-    <section class="hero">
+    <!-- Asymmetric Split Hero + Interactive AWS EIVR Flow Study -->
+    <section class="hero" id="flow-study">
       <div class="container">
-        <div class="hero-eyebrow" id="hero-eyebrow">Mumbai, India · Business Analyst &amp; Product Associate</div>
-        <h1 id="hero-headline">Turning ambiguous business needs into clear specs, self-service flows, and calm releases.</h1>
-        <p class="hero-lead" id="hero-lead">
-          I have spent 3.5 years partnering with product leads, designers, and engineers across cloud digital payments (20,000+ monthly users), healthcare platforms, HR tech, and mobile AI—owning BRDs, FRDs, Figma wireframes, Jira user stories, and production UAT.
-        </p>
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="spec-eyebrow" id="hero-eyebrow">
+              <span class="spec-id">Brief 01</span>
+              <span id="hero-eyebrow-text">Business Analyst and Product Associate · Mumbai</span>
+            </div>
 
-        <div class="hero-actions">
-          <a id="btn-tailored-resume" class="btn btn-primary" href="resumes/Kavya_Raigandhi_Resume_Master_Polished.pdf" target="_blank" rel="noopener">
-            Download Tailored Resume (PDF)
-          </a>
-          <a id="btn-friction-audit" class="btn btn-accent hidden" href="#" target="_blank" rel="noopener">
-            Download 1-Page Friction Audit (PDF)
-          </a>
-          <a class="btn btn-secondary" href="mailto:raigandhikavya1210@gmail.com?subject=Business%20Analyst%20Conversation%20—%20Kavya%20Raigandhi">
-            Email Kavya
-          </a>
-          <a class="btn btn-secondary" href="tel:+917405774900">
-            +91 7405774900
-          </a>
-        </div>
+            <h1 id="hero-headline">Business Analyst for cloud payments, IVR routing, and Agile product delivery</h1>
 
-        <div class="metrics-strip">
-          <div class="metric-item">
-            <div class="metric-val">&minus;70%</div>
-            <div class="metric-lbl">Customer Wait Time</div>
-            <div class="metric-sub">AWS EIVR routing redesign at i3 Verticals</div>
-          </div>
-          <div class="metric-item">
-            <div class="metric-val">92%+</div>
-            <div class="metric-lbl">Call Success Rate</div>
-            <div class="metric-sub">Paired with 87% customer satisfaction</div>
-          </div>
-          <div class="metric-item">
-            <div class="metric-val">20,000+</div>
-            <div class="metric-lbl">Monthly Active Users</div>
-            <div class="metric-sub">ONEGAS cloud digital payment platform</div>
-          </div>
-          <div class="metric-item">
-            <div class="metric-val">&le;15 Days</div>
-            <div class="metric-lbl">Mumbai Availability</div>
-            <div class="metric-sub">3.5 yrs experience · B.E. Computer Engg.</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Interactive AWS EIVR Flow Simulator -->
-    <section class="section" id="simulator">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <div class="section-kicker">Interactive Architecture Comparison</div>
-            <h2>How I Cut Self-Service Wait Times by 70%</h2>
-            <p class="section-desc">
-              Toggle between the legacy agent-heavy payment flow and the self-service AWS EIVR routing architecture I specified, documented (BRD/FRD), and validated through UAT at i3 Verticals.
+            <p class="hero-lead" id="hero-lead">
+              Over 3.5 years across i3 Verticals and Pardy Panda Studios, I owned BRDs, FRDs, Figma wireframes, Jira user stories, and production UAT for cloud digital payments (20,000+ monthly users), healthcare platforms, HR tech, and mobile AI products.
             </p>
+
+            <div class="hero-actions">
+              <a id="btn-tailored-resume" class="btn btn-primary" href="resumes/Kavya_Raigandhi_Resume_Master_Polished.pdf" target="_blank" rel="noopener">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3v12"></path>
+                  <path d="m7 10 5 5 5-5"></path>
+                  <path d="M5 21h14"></path>
+                </svg>
+                <span id="btn-tailored-resume-label">Download master resume (PDF)</span>
+              </a>
+
+              <a id="btn-secondary-cta" class="btn btn-secondary" href="#deliverables">
+                <svg class="icon" id="btn-secondary-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="8" y1="13" x2="16" y2="13"></line>
+                  <line x1="8" y1="17" x2="13" y2="17"></line>
+                </svg>
+                <span id="btn-secondary-label">Inspect BA deliverables</span>
+              </a>
+            </div>
+
+            <div class="hero-direct">
+              <a href="mailto:raigandhikavya1210@gmail.com?subject=Business%20Analyst%20Conversation%20—%20Kavya%20Raigandhi">raigandhikavya1210@gmail.com</a>
+              <span class="sep" aria-hidden="true">&middot;</span>
+              <a href="tel:+917405774900">+91 7405774900</a>
+              <span class="sep" aria-hidden="true">&middot;</span>
+              <span>Mumbai (&le;15 days notice)</span>
+            </div>
+          </div>
+
+          <!-- Crafted Visual Moment: Interactive AWS EIVR Architecture & Wait-Time Diagram -->
+          <div class="flow-panel" aria-labelledby="flow-panel-title">
+            <div class="flow-panel-head">
+              <div>
+                <div class="flow-panel-kicker">
+                  <span class="spec-id">REQ-IVR</span>
+                  <span>i3 Verticals · ONEGAS payment flow</span>
+                </div>
+                <h2 class="flow-panel-title" id="flow-panel-title">Self-service routing vs legacy agent queue</h2>
+              </div>
+              <div class="sim-controls" role="tablist" aria-label="Architecture flow state">
+                <button type="button" class="sim-btn active" id="sim-after-btn" data-mode="after" role="tab" aria-selected="true">After redesign</button>
+                <button type="button" class="sim-btn" id="sim-before-btn" data-mode="before" role="tab" aria-selected="false">Before</button>
+              </div>
+            </div>
+
+            <!-- Quantitative Comparison Bars -->
+            <div class="impact-bars" id="impact-bars"></div>
+
+            <!-- Connected Architectural Routing Nodes -->
+            <ol class="flow-diagram" id="flow-track"></ol>
+
+            <div class="flow-footnote" id="sim-summary"></div>
           </div>
         </div>
 
-        <div class="sim-card">
-          <div class="sim-controls" role="tablist" aria-label="Flow comparison mode">
-            <button type="button" class="sim-btn active" id="sim-after-btn" data-mode="after">After: Kavya's Self-Service Routing</button>
-            <button type="button" class="sim-btn" id="sim-before-btn" data-mode="before">Before: Legacy Agent-Heavy Flow</button>
+        <!-- Compact Tabular Metrics Ledger -->
+        <dl class="metrics-ledger">
+          <div class="metric-cell">
+            <dt class="metric-lbl">Customer wait time</dt>
+            <dd class="metric-val">&minus;70%</dd>
+            <dd class="metric-sub">vs legacy agent-heavy IVR queue</dd>
           </div>
-
-          <div class="flow-track" id="flow-track"></div>
-
-          <div class="sim-summary" id="sim-summary"></div>
-        </div>
+          <div class="metric-cell">
+            <dt class="metric-lbl">Call success rate</dt>
+            <dd class="metric-val">92%+</dd>
+            <dd class="metric-sub">Self-service AWS EIVR completion</dd>
+          </div>
+          <div class="metric-cell">
+            <dt class="metric-lbl">Customer satisfaction</dt>
+            <dd class="metric-val">87%</dd>
+            <dd class="metric-sub">Post-call CSAT across releases</dd>
+          </div>
+          <div class="metric-cell">
+            <dt class="metric-lbl">Production scale</dt>
+            <dd class="metric-val">20,000+</dd>
+            <dd class="metric-sub">Monthly active payment users</dd>
+          </div>
+        </dl>
       </div>
     </section>
 
-    <!-- Dynamically Re-Ordered Case Studies -->
+    <!-- Specification Dossier: Dynamically Ordered Case Studies -->
     <section class="section" id="case-studies">
       <div class="container">
         <div class="section-header">
-          <div>
-            <div class="section-kicker" id="cases-kicker">Verified Product &amp; BA Experience</div>
-            <h2 id="cases-heading">Selected Delivery Case Studies</h2>
+          <div class="section-meta-col">
+            <span class="spec-id">Section 02</span>
+            <span class="section-label">Verified delivery record</span>
+          </div>
+          <div class="section-title-col">
+            <h2 id="cases-heading">Selected delivery case studies</h2>
             <p class="section-desc" id="cases-desc">
-              Real web, mobile, and cloud products I helped take from stakeholder discovery through wireframes, sprint execution, and UAT sign-off.
+              Production web, mobile, and cloud systems taken from stakeholder discovery through wireframes, sprint execution, and UAT sign-off.
             </p>
           </div>
         </div>
 
-        <div class="cases-grid" id="cases-grid"></div>
+        <div class="cases-ledger" id="cases-grid"></div>
       </div>
     </section>
 
@@ -136,64 +183,95 @@
     <section class="section" id="deliverables">
       <div class="container">
         <div class="section-header">
-          <div>
-            <div class="section-kicker">Inspect the Craft</div>
-            <h2>Sanitized BA Deliverables Workbench</h2>
+          <div class="section-meta-col">
+            <span class="spec-id">Section 03</span>
+            <span class="section-label">Inspect the craft</span>
+          </div>
+          <div class="section-title-col">
+            <h2>Sanitized BA deliverables workbench</h2>
             <p class="section-desc">
-              Instead of only listing tools on a resume, inspect how I structure BRDs, Given/When/Then Jira user stories, UAT edge-case matrices, and AI-assisted BA workflows.
+              Review how requirements, Given/When/Then acceptance criteria, negative-path UAT matrices, and AI-assisted BA checks are structured before release.
             </p>
           </div>
         </div>
 
         <div class="workbench">
-          <div class="tab-bar" role="tablist" aria-label="BA Deliverable Samples">
-            <button type="button" class="tab-btn active" data-tab="brd">1. Mini-BRD &amp; Scope Matrix</button>
-            <button type="button" class="tab-btn" data-tab="jira">2. Jira User Stories (G/W/T)</button>
-            <button type="button" class="tab-btn" data-tab="uat">3. UAT &amp; Edge-Case Matrix</button>
-            <button type="button" class="tab-btn" data-tab="ai">4. AI-Augmented BA Workflow</button>
+          <div class="tab-bar" role="tablist" aria-label="BA deliverable samples">
+            <button type="button" class="tab-btn active" data-tab="brd" role="tab" aria-selected="true" aria-controls="panel-brd">01 Mini-BRD and scope</button>
+            <button type="button" class="tab-btn" data-tab="jira" role="tab" aria-selected="false" aria-controls="panel-jira">02 Jira user stories</button>
+            <button type="button" class="tab-btn" data-tab="uat" role="tab" aria-selected="false" aria-controls="panel-uat">03 UAT edge-case matrix</button>
+            <button type="button" class="tab-btn" data-tab="ai" role="tab" aria-selected="false" aria-controls="panel-ai">04 AI-augmented workflow</button>
           </div>
 
-          <div class="tab-panel active" id="panel-brd">
-            <div class="spec-grid">
-              <div class="spec-block">
-                <h4>Executive Objective &amp; Problem Statement</h4>
-                <ul>
-                  <li><strong>Business Problem:</strong> High call-center queue times during monthly utility/payment peaks drove caller abandonment and unnecessary agent cost.</li>
-                  <li><strong>Target Outcome:</strong> Enable zero-agent self-service bill lookup, payment confirmation, and smart exception routing across 20,000+ monthly users.</li>
-                  <li><strong>KPIs Tracked:</strong> Wait-time reduction (achieved <strong>70%</strong>), self-service completion (<strong>92%+</strong> call success), and post-call CSAT (<strong>87%</strong>).</li>
-                </ul>
+          <div class="tab-panel active" id="panel-brd" role="tabpanel">
+            <div class="spec-split">
+              <div class="spec-column">
+                <div class="spec-col-head">
+                  <span class="spec-id">BRD-01</span>
+                  <h3>Objective and tracked outcomes</h3>
+                </div>
+                <dl class="spec-dl">
+                  <div class="spec-row">
+                    <dt>Business problem</dt>
+                    <dd>High call-center queue times during monthly utility payment peaks increased caller abandonment and live-agent load.</dd>
+                  </div>
+                  <div class="spec-row">
+                    <dt>Target outcome</dt>
+                    <dd>Zero-agent self-service bill lookup, payment confirmation, and deterministic exception routing across 20,000+ monthly users.</dd>
+                  </div>
+                  <div class="spec-row">
+                    <dt>Verified KPIs</dt>
+                    <dd>Wait time reduced by 70% vs legacy queue, 92%+ call success rate, and 87% post-call CSAT.</dd>
+                  </div>
+                </dl>
               </div>
-              <div class="spec-block">
-                <h4>Scope Boundaries &amp; Release Governance</h4>
-                <ul>
-                  <li><strong>In Scope:</strong> Automated caller lookup, DTMF/voice payment routing, 2-strike fallback logic, confirmation receipt triggers, versioned change logs.</li>
-                  <li><strong>Out of Scope (Phase 1):</strong> Commercial multi-invoice batch splits and manual dispute adjustments (routed cleanly with context payload).</li>
-                  <li><strong>Release Controls:</strong> Formal BRD/FRD sign-off, functional + negative-path UAT sign-off, client-developer defect triage, and rollback checklist.</li>
-                </ul>
+
+              <div class="spec-column">
+                <div class="spec-col-head">
+                  <span class="spec-id">BRD-02</span>
+                  <h3>Scope boundaries and release controls</h3>
+                </div>
+                <dl class="spec-dl">
+                  <div class="spec-row">
+                    <dt>In scope</dt>
+                    <dd>Automated caller lookup, DTMF and voice payment routing, 2-strike fallback logic, receipt triggers, and versioned change logs.</dd>
+                  </div>
+                  <div class="spec-row">
+                    <dt>Out of scope (Phase 1)</dt>
+                    <dd>Commercial multi-invoice batch splits and manual dispute adjustments, routed with verified account context attached.</dd>
+                  </div>
+                  <div class="spec-row">
+                    <dt>Release gates</dt>
+                    <dd>Formal BRD/FRD sign-off, functional and negative-path UAT approval, client-developer defect triage, and rollback checklist.</dd>
+                  </div>
+                </dl>
               </div>
             </div>
           </div>
 
-          <div class="tab-panel" id="panel-jira">
-            <div id="jira-stories-container"></div>
+          <div class="tab-panel" id="panel-jira" role="tabpanel">
+            <div class="jira-list" id="jira-stories-container"></div>
           </div>
 
-          <div class="tab-panel" id="panel-uat">
-            <div class="uat-filters" id="uat-filters">
-              <button type="button" class="filter-btn active" data-cat="all">All Scenarios (6)</button>
-              <button type="button" class="filter-btn" data-cat="happy">Happy Path</button>
-              <button type="button" class="filter-btn" data-cat="edge">Boundary &amp; Timeout</button>
-              <button type="button" class="filter-btn" data-cat="security">Role &amp; Release Control</button>
+          <div class="tab-panel" id="panel-uat" role="tabpanel">
+            <div class="uat-toolbar">
+              <div class="uat-filters" id="uat-filters" role="group" aria-label="Filter UAT scenarios">
+                <button type="button" class="filter-btn active" data-cat="all" aria-pressed="true">All scenarios (6)</button>
+                <button type="button" class="filter-btn" data-cat="happy" aria-pressed="false">Happy path</button>
+                <button type="button" class="filter-btn" data-cat="edge" aria-pressed="false">Boundary and timeout</button>
+                <button type="button" class="filter-btn" data-cat="security" aria-pressed="false">Role and release control</button>
+              </div>
+              <span class="uat-hint">Select any row to inspect or focus with keyboard</span>
             </div>
             <div class="table-wrap">
               <table class="uat-table">
                 <thead>
                   <tr>
-                    <th>Test ID</th>
-                    <th>Category</th>
-                    <th>Scenario &amp; Precondition</th>
-                    <th>Expected System Behavior</th>
-                    <th>Gate</th>
+                    <th scope="col">Test ID</th>
+                    <th scope="col">Category</th>
+                    <th scope="col">Scenario and precondition</th>
+                    <th scope="col">Expected system behavior</th>
+                    <th scope="col">Gate</th>
                   </tr>
                 </thead>
                 <tbody id="uat-tbody"></tbody>
@@ -201,23 +279,48 @@
             </div>
           </div>
 
-          <div class="tab-panel" id="panel-ai">
-            <div class="spec-grid">
-              <div class="spec-block">
-                <h4>How I Use ChatGPT &amp; Claude in BA Delivery</h4>
-                <ul>
-                  <li><strong>Faster Edge-Case Discovery:</strong> Stress-test drafted user stories for missing negative paths, timeout states, and role-permission gaps before Sprint Planning.</li>
-                  <li><strong>Test Case Acceleration:</strong> Expand verified BRD business rules into structured Given/When/Then UAT matrices, then manually validate every clause against stakeholder sign-off.</li>
-                  <li><strong>Stakeholder Clarity:</strong> Convert technical API constraints into crisp business-friendly decision briefs for client walkthroughs.</li>
-                </ul>
+          <div class="tab-panel" id="panel-ai" role="tabpanel">
+            <div class="spec-split">
+              <div class="spec-column">
+                <div class="spec-col-head">
+                  <span class="spec-id">AI-01</span>
+                  <h3>ChatGPT and Claude in BA delivery</h3>
+                </div>
+                <dl class="spec-dl">
+                  <div class="spec-row">
+                    <dt>Edge-case stress testing</dt>
+                    <dd>Review drafted user stories for missing negative paths, timeout windows, and role-permission gaps before sprint planning.</dd>
+                  </div>
+                  <div class="spec-row">
+                    <dt>Test case expansion</dt>
+                    <dd>Expand approved BRD business rules into structured Given/When/Then UAT matrices, then verify every clause with stakeholders.</dd>
+                  </div>
+                  <div class="spec-row">
+                    <dt>Stakeholder briefs</dt>
+                    <dd>Translate technical API and routing constraints into concise decision summaries for client walkthroughs.</dd>
+                  </div>
+                </dl>
               </div>
-              <div class="spec-block">
-                <h4>Tool Stack &amp; Human-in-the-Loop Standards</h4>
-                <ul>
-                  <li><strong>Backlog &amp; Delivery:</strong> Jira, Azure DevOps, ClickUp, Trello across Agile Scrum, Hybrid, and Waterfall SDLCs.</li>
-                  <li><strong>Visual &amp; Modeling:</strong> Figma wireframes, UML, Use Case Diagrams, Data Flow Diagrams (DFD), Excel.</li>
-                  <li><strong>Guardrail:</strong> Zero sensitive client PII entered into external prompts; every requirement and UAT sign-off is human-verified with developers and business owners.</li>
-                </ul>
+
+              <div class="spec-column">
+                <div class="spec-col-head">
+                  <span class="spec-id">AI-02</span>
+                  <h3>Tooling and verification standards</h3>
+                </div>
+                <dl class="spec-dl">
+                  <div class="spec-row">
+                    <dt>Backlog and SDLC</dt>
+                    <dd>Jira, Azure DevOps, ClickUp, and Trello across Agile Scrum, Hybrid, and Waterfall delivery cycles.</dd>
+                  </div>
+                  <div class="spec-row">
+                    <dt>Modeling and UX</dt>
+                    <dd>Figma wireframes, UML, Use Case Diagrams, Data Flow Diagrams (DFD), and Excel.</dd>
+                  </div>
+                  <div class="spec-row">
+                    <dt>Privacy guardrail</dt>
+                    <dd>No client PII entered into external prompts; every requirement and UAT sign-off is verified directly with engineering and business leads.</dd>
+                  </div>
+                </dl>
               </div>
             </div>
           </div>
@@ -225,51 +328,81 @@
       </div>
     </section>
 
-    <!-- Recruiter Quick-Facts -->
+    <!-- Asymmetric Credentials & Direct Contact Band -->
     <section class="section" id="credentials">
       <div class="container">
         <div class="section-header">
-          <div>
-            <div class="section-kicker">Recruiter Snapshot</div>
-            <h2>Ready to Contribute in Mumbai</h2>
+          <div class="section-meta-col">
+            <span class="spec-id">Section 04</span>
+            <span class="section-label">Recruiter snapshot</span>
+          </div>
+          <div class="section-title-col">
+            <h2>Ready to join in Mumbai</h2>
           </div>
         </div>
 
-        <div class="facts-grid">
-          <div class="fact-box">
-            <h4>Experience &amp; Location</h4>
-            <p><strong>3.5 Years</strong> (Mar 2022 – Dec 2025) at i3 Verticals, Inc. &amp; Pardy Panda Studios. Based in <strong>Mumbai</strong> (open to South, Central &amp; Western Mumbai). <strong>Immediate joiner (&le;15 days)</strong>.</p>
-          </div>
-          <div class="fact-box">
-            <h4>Education &amp; Foundation</h4>
-            <p><strong>B.E. in Computer Engineering</strong> (Gujarat Technological University, 2021) — comfortable bridging business stakeholders and engineering teams on APIs, cloud systems, and UAT.</p>
-          </div>
-          <div class="fact-box">
-            <h4>Direct Contact</h4>
-            <p>
-              <strong>Email:</strong> <a href="mailto:raigandhikavya1210@gmail.com">raigandhikavya1210@gmail.com</a><br />
-              <strong>Phone:</strong> <a href="tel:+917405774900">+91 7405774900</a><br />
-              <strong>Resumes:</strong> <a id="footer-resume-link" href="resumes/Kavya_Raigandhi_Resume_Master_Polished.pdf" target="_blank" rel="noopener">Download Tailored PDF</a>
-            </p>
-          </div>
+        <div class="credentials-split">
+          <dl class="credentials-ledger">
+            <div class="cred-row">
+              <dt>Experience</dt>
+              <dd>3.5 years (Mar 2022 – Dec 2025) as Business Analyst at i3 Verticals, Inc. and Pardy Panda Studios Pvt. Ltd.</dd>
+            </div>
+            <div class="cred-row">
+              <dt>Location and notice</dt>
+              <dd>Based in Mumbai (open to South, Central, and Western Mumbai). Immediate joiner (&le;15 days).</dd>
+            </div>
+            <div class="cred-row">
+              <dt>Education</dt>
+              <dd>B.E. in Computer Engineering, Gujarat Technological University (2021) — comfortable bridging business stakeholders and engineers on APIs, cloud systems, and UAT.</dd>
+            </div>
+          </dl>
+
+          <aside class="contact-card">
+            <div class="spec-id">Direct contact</div>
+            <h3>Schedule a 10-minute conversation</h3>
+            <ul class="contact-list">
+              <li>
+                <span class="contact-key">Email</span>
+                <a href="mailto:raigandhikavya1210@gmail.com">raigandhikavya1210@gmail.com</a>
+              </li>
+              <li>
+                <span class="contact-key">Phone</span>
+                <a href="tel:+917405774900">+91 7405774900</a>
+              </li>
+              <li>
+                <span class="contact-key">Resume</span>
+                <a id="footer-resume-link" href="resumes/Kavya_Raigandhi_Resume_Master_Polished.pdf" target="_blank" rel="noopener">Download tailored PDF</a>
+              </li>
+              <li id="footer-audit-row" class="hidden">
+                <span class="contact-key">Audit</span>
+                <a id="footer-audit-link" href="#" target="_blank" rel="noopener">Download 1-page friction audit</a>
+              </li>
+            </ul>
+          </aside>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Subtle Live Company Personalization Previewer -->
+  <!-- Company Personalization Previewer -->
   <footer class="switcher-bar">
     <div class="container">
       <div class="switcher-box">
-        <div>
-          <strong style="font-size:14px;">Preview Company-Tailored View (550 Mumbai Employers)</strong>
-          <div style="font-size:12.5px;color:var(--ink-muted);">Type any target Mumbai employer to see its personalized case-study order, tailored resume, and friction audit link.</div>
+        <div class="switcher-copy">
+          <div class="switcher-title">Company-tailored view (550 Mumbai employers)</div>
+          <p class="switcher-desc">Select any Mumbai employer to preview its matched case-study order, vertical resume, and friction audit.</p>
         </div>
         <div class="switcher-controls">
-          <input type="text" id="company-search" list="company-datalist" class="switcher-input" placeholder="e.g., Knowlarity, BrowserStack, Easebuzz..." aria-label="Select company to preview" />
+          <input type="text" id="company-search" list="company-datalist" class="switcher-input" placeholder="Find a Mumbai company" aria-label="Find a Mumbai company" />
           <datalist id="company-datalist"></datalist>
-          <button type="button" class="btn btn-secondary" id="btn-apply-company">Preview</button>
-          <button type="button" class="btn btn-primary" id="btn-copy-link">Copy Tailored URL</button>
+          <button type="button" class="btn btn-secondary btn-compact" id="btn-apply-company">Preview</button>
+          <button type="button" class="btn btn-primary btn-compact" id="btn-copy-link">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+            <span>Copy tailored URL</span>
+          </button>
           <span class="copy-feedback" id="copy-feedback" aria-live="polite"></span>
         </div>
       </div>

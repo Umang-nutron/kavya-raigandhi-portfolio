@@ -3,77 +3,81 @@
 
   const VERTICAL_CONFIG = {
     voice_cpaas_ai: {
-      label: "Cloud Voice, IVR, CPaaS & Conversational AI",
-      heroHeadline: "Designing self-service IVR & AI workflows that cut wait times by 70%.",
+      label: "Cloud voice, IVR, CPaaS, and conversational AI",
+      heroHeadline: "Self-service IVR and AI workflows that cut wait times by 70%",
       heroLead:
-        "Most recently at i3 Verticals, I architected AWS EIVR call flows and routing logic for 20,000+ monthly users—cutting wait time by 70% with 92%+ call success and 87% CSAT—and scoped mobile AI call summarization for Productive.ai.",
+        "At i3 Verticals, I architected AWS EIVR call flows and routing logic for 20,000+ monthly users, cutting wait times by 70% with 92%+ call success and 87% CSAT. Previously at Pardy Panda Studios, I scoped mobile AI call summarization for Productive.ai.",
       caseOrder: ["onegas", "productive", "ingenii", "surgiyo", "keo"],
       resumeFile: "resumes/Kavya_Raigandhi_Resume_Voice_IVR_CPaaS_AI.pdf",
-      resumeLabel: "Download Voice/IVR & AI Resume (PDF)",
+      resumeLabel: "Voice/IVR & AI resume (PDF)",
     },
     payments_fintech: {
-      label: "Digital Payments, Fintech, Lending & RegTech",
-      heroHeadline: "Translating complex payment & fintech workflows into clean specs and stable releases.",
+      label: "Digital payments, fintech, lending, and RegTech",
+      heroHeadline: "Clear specs, change logs, and UAT for cloud payment platforms",
       heroLead:
-        "Most recently at i3 Verticals, I owned BRDs, FRDs, user stories, change logs, and UAT for a cloud digital payment platform (20,000+ monthly users)—cutting wait time by 70% while sustaining 92%+ call success and 87% CSAT.",
+        "At i3 Verticals, I owned BRDs, FRDs, user stories, change logs, and UAT for a cloud digital payment platform serving 20,000+ monthly users, cutting wait times by 70% while sustaining 92%+ call success and 87% CSAT.",
       caseOrder: ["onegas", "ingenii", "productive", "surgiyo", "keo"],
       resumeFile: "resumes/Kavya_Raigandhi_Resume_Payments_Fintech.pdf",
-      resumeLabel: "Download Payments & Fintech Resume (PDF)",
+      resumeLabel: "Payments & Fintech resume (PDF)",
     },
     bfsi_insurtech: {
-      label: "Banking, NBFC Digital, InsurTech & BFSI Tech",
-      heroHeadline: "Bringing BRD/FRD rigor, process clarity, and calm UAT governance to BFSI products.",
+      label: "Banking, NBFC digital, InsurTech, and BFSI tech",
+      heroHeadline: "BRD/FRD rigor, process models, and calm UAT governance for BFSI",
       heroLead:
-        "Across 3.5 years (B.E. Computer Engineering), I have bridged business stakeholders and developers—owning BRDs, FRDs, UML/DFD process models, change logs, and UAT for a 20,000+ monthly user cloud payment platform (92%+ success, 87% CSAT).",
+        "Across 3.5 years (B.E. Computer Engineering), I bridged business stakeholders and engineering teams, owning BRDs, FRDs, UML and DFD process models, change logs, and UAT for a 20,000+ monthly user cloud payment platform (92%+ success, 87% CSAT).",
       caseOrder: ["onegas", "ingenii", "keo", "productive", "surgiyo"],
       resumeFile: "resumes/Kavya_Raigandhi_Resume_BFSI_InsurTech.pdf",
-      resumeLabel: "Download BFSI & InsurTech Resume (PDF)",
+      resumeLabel: "BFSI & InsurTech resume (PDF)",
     },
     healthtech_clinical: {
-      label: "HealthTech, Clinical Platforms & Diagnostics Digital",
-      heroHeadline: "Scoping intuitive clinician and patient workflows backed by cloud UAT rigor.",
+      label: "HealthTech, clinical platforms, and diagnostics digital",
+      heroHeadline: "Clinician and patient workflows backed by cloud UAT rigor",
       heroLead:
-        "I scoped surgical video and metadata workflows for Surgiyo and patient consultation booking flows for Keo Medical at Pardy Panda Studios, and most recently owned BRD/FRD specs and UAT for a 20,000+ monthly user cloud platform (92%+ success, 87% CSAT).",
+        "I scoped surgical video and metadata workflows for Surgiyo and patient consultation booking flows for Keo Medical at Pardy Panda Studios, and owned BRD/FRD specs and UAT for a 20,000+ monthly user cloud platform (92%+ success, 87% CSAT).",
       caseOrder: ["surgiyo", "keo", "onegas", "productive", "ingenii"],
       resumeFile: "resumes/Kavya_Raigandhi_Resume_HealthTech_Clinical.pdf",
-      resumeLabel: "Download HealthTech & Clinical Resume (PDF)",
+      resumeLabel: "HealthTech & Clinical resume (PDF)",
     },
     hrtech_b2b_saas: {
-      label: "HR Tech, B2B SaaS, MarTech & AI Analytics",
-      heroHeadline: "Shipping multi-portal B2B SaaS, HR Tech, and AI workflows from discovery to UAT.",
+      label: "HR tech, B2B SaaS, MarTech, and AI analytics",
+      heroHeadline: "Multi-portal B2B SaaS, HR tech, and AI workflows from discovery to UAT",
       heroLead:
-        "I defined dual-portal recruitment workflows for Ingenii, mobile AI call summarization for Productive.ai, and cloud self-service routing for 20,000+ monthly users at i3 Verticals (-70% wait time, 92%+ success)—using Jira, Azure DevOps, Figma, and ChatGPT/Claude.",
+        "I defined dual-portal recruitment workflows for Ingenii, mobile AI call summarization for Productive.ai, and cloud self-service routing for 20,000+ monthly users at i3 Verticals (−70% wait time, 92%+ call success) using Jira, Azure DevOps, Figma, and ChatGPT/Claude.",
       caseOrder: ["ingenii", "productive", "onegas", "surgiyo", "keo"],
       resumeFile: "resumes/Kavya_Raigandhi_Resume_HRTech_B2B_SaaS.pdf",
-      resumeLabel: "Download SaaS & HR Tech Resume (PDF)",
+      resumeLabel: "SaaS & HR Tech resume (PDF)",
     },
     product_consumer: {
-      label: "Digital Product Engineering, Consumer Tech & E-Commerce",
-      heroHeadline: "Bridging product vision, Figma wireframes, and Agile engineering to ship faster.",
+      label: "Digital product engineering, consumer tech, and e-commerce",
+      heroHeadline: "Product specs, Figma wireframes, and Agile Scrum delivery that ship cleanly",
       heroLead:
-        "Over 3.5 years as a Business Analyst & Product Associate, I shipped multi-domain web and mobile apps (Productive.ai, Surgiyo, Ingenii, Transconnect) and redesigned self-service cloud payment flows for 20,000+ monthly users (-70% wait time, 87% CSAT).",
+        "Over 3.5 years as a Business Analyst and Product Associate, I shipped multi-domain web and mobile apps (Productive.ai, Surgiyo, Ingenii, Transconnect) and redesigned self-service cloud payment flows for 20,000+ monthly users (−70% wait time, 87% CSAT).",
       caseOrder: ["onegas", "productive", "surgiyo", "ingenii", "keo"],
       resumeFile: "resumes/Kavya_Raigandhi_Resume_Product_Consumer_Tech.pdf",
-      resumeLabel: "Download Product & Consumer Tech Resume (PDF)",
+      resumeLabel: "Product & Consumer resume (PDF)",
     },
   };
 
   const CASE_STUDIES = {
     onegas: {
-      domain: "Cloud Digital Payments & AWS EIVR · i3 Verticals (2025)",
-      title: "ONEGAS — Self-Service Cloud Payment & IVR Routing Platform",
+      code: "CASE-01",
+      org: "i3 Verticals · 2025",
+      domain: "Cloud payments & AWS EIVR",
+      title: "ONEGAS self-service cloud payment and IVR routing platform",
       summary:
         "Owned requirements gathering, BRDs, FRDs, routing logic, change logs, and production UAT for a cloud-based IVR payment platform serving 20,000+ monthly users.",
       bullets: [
-        "Architected self-service IVR call flows and routing logic, reducing wait time by 70% by removing manual agent dependency.",
-        "Improved usability and exception paths to sustain 92%+ call success and 87% customer satisfaction.",
-        "Served as primary liaison between client stakeholders and engineering through controlled releases and defect triage.",
+        "Architected self-service IVR call flows and routing logic, reducing customer wait time by 70% vs the legacy agent-heavy queue.",
+        "Improved menu usability and exception paths to sustain 92%+ call success and 87% post-call customer satisfaction.",
+        "Served as primary liaison between client stakeholders and developers through controlled releases and defect triage.",
       ],
-      tools: "AWS EIVR · BRD/FRD · Jira · Azure DevOps · Change Logs · Functional Testing & UAT",
+      tools: "AWS EIVR · BRD/FRD · Jira · Azure DevOps · Change logs · Functional testing and UAT",
     },
     productive: {
-      domain: "Mobile AI Product (iOS & Android) · Pardy Panda Studios",
-      title: "Productive.ai — AI Call Recording, Summarization & Keyword Extraction",
+      code: "CASE-02",
+      org: "Pardy Panda Studios",
+      domain: "Mobile AI (iOS & Android)",
+      title: "Productive.ai call recording, summarization, and keyword extraction",
       summary:
         "Defined end-to-end mobile requirements and streamlined call-handling user journeys for an AI call assistant across iOS and Android.",
       bullets: [
@@ -81,23 +85,27 @@
         "Authored functional specifications, user stories, acceptance criteria, and test plans for Agile Scrum sprints.",
         "Executed functional testing and supported deployment validation alongside engineering and UX.",
       ],
-      tools: "Agile Scrum · User Stories · Acceptance Criteria · Figma · Mobile UAT · AI Workflows",
+      tools: "Agile Scrum · User stories · Acceptance criteria · Figma · Mobile UAT · AI workflows",
     },
     surgiyo: {
-      domain: "HealthTech (Web & Mobile) · Pardy Panda Studios",
-      title: "Surgiyo — Surgical Video Editing & Clinical Education Platform",
+      code: "CASE-03",
+      org: "Pardy Panda Studios",
+      domain: "HealthTech (Web & Mobile)",
+      title: "Surgiyo surgical video editing and clinical education platform",
       summary:
         "Scoped clinician-friendly workflows enabling surgeons to upload, edit, caption, and publish procedural videos with structured medical metadata.",
       bullets: [
-        "Translated clinical educator requirements into clear web/mobile user stories and Figma wireframes.",
+        "Translated clinical educator requirements into web and mobile user stories and Figma wireframes.",
         "Defined structured surgical metadata schemas and captioning specs to improve discoverability and usability.",
         "Partnered closely with design and engineering through functional testing and UAT release sign-off.",
       ],
-      tools: "Healthcare UX · Figma Wireframes · User Stories · Acceptance Criteria · Web/Mobile UAT",
+      tools: "Healthcare UX · Figma wireframes · User stories · Acceptance criteria · Web and mobile UAT",
     },
     ingenii: {
-      domain: "HR Tech Dual-Portal SaaS · Pardy Panda Studios",
-      title: "Ingenii — Hiring Manager & Candidate Recruitment Platform",
+      code: "CASE-04",
+      org: "Pardy Panda Studios",
+      domain: "HR tech dual-portal SaaS",
+      title: "Ingenii hiring manager and candidate recruitment platform",
       summary:
         "Defined dual-portal requirements connecting hiring managers and candidates across the full recruitment lifecycle.",
       bullets: [
@@ -105,123 +113,119 @@
         "Collaborated with product leads on competitor analysis, backlog prioritization, and sprint roadmaps.",
         "Validated portal permissions, notifications, and end-to-end hiring status transitions during UAT.",
       ],
-      tools: "Dual-Portal Architecture · UML/DFD · Sprint Planning · Figma · Jira/ClickUp · UAT",
+      tools: "Dual-portal architecture · UML/DFD · Sprint planning · Figma · Jira and ClickUp · UAT",
     },
     keo: {
-      domain: "Healthcare Web & Patient Journeys · Pardy Panda Studios",
-      title: "Keo Medical — Patient Information Architecture & Consultation Booking",
+      code: "CASE-05",
+      org: "Pardy Panda Studios",
+      domain: "Healthcare web & booking",
+      title: "Keo Medical patient information architecture and consultation booking",
       summary:
-        "Captured requirements and information architecture for a vein ablation treatment portal focused on clear patient education and booking conversion.",
+        "Captured requirements and information architecture for a vein ablation treatment portal focused on patient education and booking conversion.",
       bullets: [
-        "Mapped end-to-end consultation booking and patient inquiry flows to reduce navigation ambiguity.",
-        "Structured clinical treatment pages so patients could evaluate procedures and book smoothly.",
+        "Mapped end-to-end consultation booking and patient inquiry flows to remove navigation ambiguity.",
+        "Structured clinical treatment pages so patients could evaluate procedures and book directly.",
         "Validated booking forms, confirmation states, and responsive UX prior to launch.",
       ],
-      tools: "Information Architecture · Patient Journey Mapping · Wireframes · Functional Testing",
+      tools: "Information architecture · Patient journey mapping · Wireframes · Functional testing",
     },
   };
 
   const SIM_MODES = {
     after: {
+      bars: [
+        { label: "Wait time", val: "−70% vs legacy", scale: 0.3, cls: "" },
+        { label: "Call success", val: "92%+ self-service", scale: 0.92, cls: "" },
+      ],
       steps: [
         {
-          num: "STEP 01",
-          title: "Instant Caller & Account Match",
-          desc: "AWS EIVR identifies returning account context immediately, surfacing a direct 1-key payment path without repeating prompts.",
-          cls: "improved",
+          id: "01",
+          title: "Instant caller and account match",
+          desc: "AWS EIVR identifies returning account context immediately, surfacing a direct 1-key payment path without repeated prompts.",
         },
         {
-          num: "STEP 02",
-          title: "Streamlined Self-Service Routing",
-          desc: "Redesigned call-tree eliminates redundant menus and guides callers cleanly through balance lookup and payment confirmation.",
-          cls: "improved",
+          id: "02",
+          title: "Streamlined self-service routing",
+          desc: "Flattened call tree removes redundant menus and guides callers cleanly through balance lookup and payment confirmation.",
         },
         {
-          num: "STEP 03",
-          title: "Graceful 2-Strike Fallback",
-          desc: "On misrecognition or timeout, structured retry rules prevent infinite loops and pass context cleanly when escalation is needed.",
-          cls: "improved",
+          id: "03",
+          title: "Deterministic 2-strike fallback",
+          desc: "Structured retry rules prevent infinite loops on silence or invalid keypad entries and pass verified context on escalation.",
         },
         {
-          num: "STEP 04",
-          title: "Validated Confirmation & UAT",
-          desc: "Real-time receipt confirmation backed by versioned change logs, negative-path UAT coverage, and controlled release checks.",
-          cls: "improved",
+          id: "04",
+          title: "Validated receipt and UAT release gate",
+          desc: "Real-time confirmation backed by versioned change logs, negative-path UAT sign-off, and controlled release checks.",
         },
       ],
-      summary: [
-        { label: "Wait Time Impact", val: "70% Reduction", cls: "good" },
-        { label: "Call Completion", val: "92%+ Call Success", cls: "good" },
-        { label: "Customer Satisfaction", val: "87% CSAT (20k+ Monthly Users)", cls: "good" },
-      ],
+      footnote: "<strong>Verified outcome:</strong> 70% wait-time reduction · 92%+ call success · 87% CSAT across 20,000+ monthly users",
+      cls: "",
     },
     before: {
+      bars: [
+        { label: "Wait time", val: "Baseline queue", scale: 1.0, cls: "friction" },
+        { label: "Agent handoff", val: "High peak overflow", scale: 0.78, cls: "friction" },
+      ],
       steps: [
         {
-          num: "STEP 01",
-          title: "Generic Nested Menu Tree",
-          desc: "Callers navigated multiple static DTMF layers before reaching billing or payment options.",
-          cls: "friction",
+          id: "01",
+          title: "Deep nested DTMF menu tree",
+          desc: "Callers navigated multiple static layers before reaching routine billing or payment options.",
         },
         {
-          num: "STEP 02",
-          title: "High Live-Agent Dependency",
-          desc: "Routine balance and payment requests defaulted to live queues, creating peak-hour bottlenecks.",
-          cls: "friction",
+          id: "02",
+          title: "Heavy live-agent dependency",
+          desc: "Routine balance and bill payment calls defaulted into live queues, creating peak-hour wait bottlenecks.",
         },
         {
-          num: "STEP 03",
-          title: "Unstructured Input Failures",
-          desc: "No-input or invalid keypad entries looped callers back to the main menu, increasing abandonment.",
-          cls: "friction",
+          id: "03",
+          title: "Unstructured input failures",
+          desc: "No-input or invalid keypad entries looped callers back to the main menu, driving abandonment.",
         },
         {
-          num: "STEP 04",
-          title: "Manual Triage & Rework",
-          desc: "Context dropped on agent transfer, requiring repeat verification and longer average handle times.",
-          cls: "friction",
+          id: "04",
+          title: "Context dropped on transfer",
+          desc: "Manual agent handoffs lost caller verification state, requiring repeat authentication and longer handle times.",
         },
       ],
-      summary: [
-        { label: "Queue Bottleneck", val: "High Peak Wait Times", cls: "warn" },
-        { label: "Self-Service Containment", val: "Heavy Agent Dependency", cls: "warn" },
-        { label: "Caller Experience", val: "Repeat Verification & Drop-Offs", cls: "warn" },
-      ],
+      footnote: "<strong>Legacy bottleneck:</strong> High peak wait times, repeat verification, and avoidable live-agent load",
+      cls: "friction",
     },
   };
 
   const JIRA_STORIES = [
     {
       key: "BA-401",
-      meta: "Story Points: 5 · Priority: High · Jira / Azure DevOps Ready",
+      meta: "5 pts · High priority · Jira / Azure DevOps",
       story:
-        "As a returning utility/payment customer, I want automated account lookup and a 1-step self-service payment flow so that I complete my bill payment without waiting for a live agent.",
+        "As a returning utility payment customer, I want automated account lookup and a 1-step self-service payment flow so that I complete my bill payment without waiting for a live agent.",
       gwt: [
-        ["GIVEN", "an active customer dials into the AWS EIVR payment line with a registered phone or account number,"],
-        ["WHEN", "the caller confirms their balance and enters valid payment authorization,"],
-        ["THEN", "the system processes the transaction, announces a confirmation ID, and logs completion without agent handoff."],
+        ["Given", "an active customer dials into the AWS EIVR payment line with a registered phone or account number,"],
+        ["When", "the caller confirms their balance and enters valid payment authorization,"],
+        ["Then", "the system processes the transaction, announces a confirmation ID, and logs completion without agent handoff."],
       ],
     },
     {
       key: "BA-402",
-      meta: "Story Points: 3 · Priority: High · Exception & Fallback Spec",
+      meta: "3 pts · High priority · Exception and fallback spec",
       story:
-        "As a customer experiencing input/recognition errors, I want structured 2-strike retry guidance and context-preserving fallback so that I never get trapped in an IVR loop.",
+        "As a customer experiencing input or recognition errors, I want structured 2-strike retry guidance and context-preserving fallback so that I never get trapped in an IVR loop.",
       gwt: [
-        ["GIVEN", "two consecutive no-input or invalid DTMF events occur at any payment node,"],
-        ["WHEN", "the fallback rule triggers,"],
-        ["THEN", "the system offers a clear retry prompt or routes to an agent with verified account context attached."],
+        ["Given", "two consecutive no-input or invalid DTMF events occur at any payment node,"],
+        ["When", "the fallback rule triggers,"],
+        ["Then", "the system offers a clear retry prompt or routes to an agent with verified account context attached."],
       ],
     },
     {
       key: "BA-403",
-      meta: "Story Points: 5 · Priority: Medium · Dual-Portal SaaS Example",
+      meta: "5 pts · Medium priority · Dual-portal SaaS",
       story:
         "As a hiring manager on a dual-portal HR platform, I want to invite shortlisted candidates and track referral status in real time so that hiring stages stay synchronized across both portals.",
       gwt: [
-        ["GIVEN", "an authenticated hiring manager selects a candidate profile,"],
-        ["WHEN", "an interview invitation is sent,"],
-        ["THEN", "the candidate portal reflects the new stage immediately and logs an auditable status timestamp."],
+        ["Given", "an authenticated hiring manager selects a candidate profile,"],
+        ["When", "an interview invitation is sent,"],
+        ["Then", "the candidate portal reflects the new stage immediately and logs an auditable status timestamp."],
       ],
     },
   ];
@@ -230,84 +234,103 @@
     {
       id: "UAT-01",
       cat: "happy",
-      catLabel: "Happy Path",
-      scenario: "Returning user completes self-service payment via AWS EIVR using valid account & payment token.",
-      expected: "Payment succeeds, confirmation code announced, transaction logged with 0 agent handoff.",
-      gate: "PASS",
+      catLabel: "Happy path",
+      scenario: "Returning user completes self-service payment via AWS EIVR using a valid account and payment token.",
+      expected: "Payment succeeds, confirmation code announced, transaction logged with 0 agent handoffs.",
+      gate: "Pass",
     },
     {
       id: "UAT-02",
       cat: "edge",
-      catLabel: "Boundary & Timeout",
-      scenario: "Caller enters invalid DTMF twice or remains silent beyond configured timeout window.",
+      catLabel: "Boundary and timeout",
+      scenario: "Caller enters invalid DTMF twice or remains silent beyond the configured timeout window.",
       expected: "2-strike fallback triggers cleanly; no infinite menu loop; caller routed or offered SMS link.",
-      gate: "PASS",
+      gate: "Pass",
     },
     {
       id: "UAT-03",
       cat: "edge",
-      catLabel: "Boundary & Timeout",
-      scenario: "Payment gateway returns delayed response (>15s) while caller presses confirm key twice.",
+      catLabel: "Boundary and timeout",
+      scenario: "Payment gateway returns a delayed response (>15s) while caller presses confirm twice.",
       expected: "Idempotency check prevents duplicate debit; single status confirmation returned.",
-      gate: "PASS",
+      gate: "Pass",
     },
     {
       id: "UAT-04",
       cat: "happy",
-      catLabel: "Happy Path",
-      scenario: "Surgeon uploads procedural video with structured specialty metadata & captions on mobile.",
+      catLabel: "Happy path",
+      scenario: "Surgeon uploads procedural video with structured specialty metadata and captions on mobile.",
       expected: "Video saves cleanly, metadata indexes accurately, and preview renders identically on web.",
-      gate: "PASS",
+      gate: "Pass",
     },
     {
       id: "UAT-05",
       cat: "security",
-      catLabel: "Role & Release Control",
-      scenario: "Candidate attempts to access hiring-manager-only referral route on dual-portal HR app.",
-      expected: "HTTP 403 / clean redirect enforced; zero unauthorized candidate or employer data exposed.",
-      gate: "PASS",
+      catLabel: "Role and release control",
+      scenario: "Candidate attempts to access a hiring-manager-only referral route on the dual-portal HR app.",
+      expected: "HTTP 403 or clean redirect enforced; zero unauthorized candidate or employer data exposed.",
+      gate: "Pass",
     },
     {
       id: "UAT-06",
       cat: "security",
-      catLabel: "Role & Release Control",
+      catLabel: "Role and release control",
       scenario: "Controlled production release deployed with updated routing prompts and versioned change log.",
       expected: "Post-deploy smoke test validates routing parity; rollback plan verified against baseline.",
-      gate: "PASS",
+      gate: "Pass",
     },
   ];
 
   let allCompanies = {};
   let currentSlug = "";
+  let selectedUatId = "";
 
   function renderSimulator(mode) {
     const data = SIM_MODES[mode] || SIM_MODES.after;
+    const barsEl = document.getElementById("impact-bars");
     const track = document.getElementById("flow-track");
     const summary = document.getElementById("sim-summary");
+
+    barsEl.innerHTML = data.bars
+      .map(
+        (b) => `
+      <div>
+        <div class="bar-metric-head">
+          <span class="bar-metric-label">${b.label}</span>
+          <span class="bar-metric-val ${b.cls}">${b.val}</span>
+        </div>
+        <div class="bar-track">
+          <div class="bar-fill ${b.cls}" style="transform: scaleX(${b.scale})"></div>
+        </div>
+      </div>`
+      )
+      .join("");
 
     track.innerHTML = data.steps
       .map(
         (s) => `
-      <div class="flow-step ${s.cls}">
-        <div class="step-num">${s.num}</div>
-        <div class="step-title">${s.title}</div>
-        <div class="step-desc">${s.desc}</div>
-      </div>`
+      <li class="flow-node ${data.cls}">
+        <div class="node-rail" aria-hidden="true">
+          <span class="node-dot"></span>
+          <span class="node-line"></span>
+        </div>
+        <div class="node-body">
+          <div class="node-top">
+            <span class="node-id">${s.id}</span>
+            <span class="node-title">${s.title}</span>
+          </div>
+          <p class="node-desc">${s.desc}</p>
+        </div>
+      </li>`
       )
       .join("");
 
-    summary.innerHTML = data.summary
-      .map(
-        (m) => `
-      <div>
-        <div class="sim-stat-label">${m.label}</div>
-        <div class="sim-stat-val ${m.cls}">${m.val}</div>
-      </div>`
-      )
-      .join("");
+    summary.innerHTML = `<span>${data.footnote}</span>`;
 
     document.querySelectorAll(".sim-btn").forEach((b) => {
-      b.classList.toggle("active", b.dataset.mode === mode);
+      const isActive = b.dataset.mode === mode;
+      b.classList.toggle("active", isActive);
+      b.setAttribute("aria-selected", String(isActive));
     });
   }
 
@@ -318,24 +341,27 @@
     grid.innerHTML = cfg.caseOrder
       .map((key, idx) => {
         const c = CASE_STUDIES[key];
+        const displayCode = `CASE-0${idx + 1}`;
         const isFirst = idx === 0;
-        const badgeText = companyName
-          ? `Best Match for ${companyName}`
-          : `Top Match · ${cfg.label}`;
+        const matchLine = companyName
+          ? `Closest match for ${companyName}`
+          : "Primary domain match";
         return `
-        <article class="case-card ${isFirst ? "featured" : ""}">
-          <div>
-            <div class="case-meta">
-              <span class="case-domain">${c.domain}</span>
-              ${isFirst ? `<span class="match-badge">${badgeText}</span>` : ""}
-            </div>
+        <article class="case-entry ${isFirst ? "featured" : ""}">
+          <div class="case-aside">
+            <span class="spec-id">${displayCode}</span>
+            <span class="case-org">${c.org}</span>
+            <span class="case-domain">${c.domain}</span>
+            ${isFirst ? `<span class="match-note">${matchLine}</span>` : ""}
+          </div>
+          <div class="case-main">
             <h3>${c.title}</h3>
-            <p>${c.summary}</p>
+            <p class="case-summary">${c.summary}</p>
             <ul class="case-bullets">
               ${c.bullets.map((b) => `<li>${b}</li>`).join("")}
             </ul>
+            <div class="case-tools">${c.tools}</div>
           </div>
-          <div class="case-tools">${c.tools}</div>
         </article>`;
       })
       .join("");
@@ -347,12 +373,17 @@
       (s) => `
       <div class="jira-card">
         <div class="jira-top">
-          <span class="jira-key">${s.key}</span>
+          <span class="spec-id">${s.key}</span>
           <span class="jira-meta">${s.meta}</span>
         </div>
         <div class="jira-story">${s.story}</div>
         <div class="gwt-list">
-          ${s.gwt.map(([kw, txt]) => `<div><strong>${kw}</strong> ${txt}</div>`).join("")}
+          ${s.gwt
+            .map(
+              ([kw, txt]) =>
+                `<div class="gwt-row"><span class="gwt-kw">${kw}</span><span>${txt}</span></div>`
+            )
+            .join("")}
         </div>
       </div>`
     ).join("");
@@ -364,15 +395,31 @@
     tbody.innerHTML = rows
       .map(
         (r) => `
-      <tr>
+      <tr tabindex="0" data-uat-id="${r.id}" class="${selectedUatId === r.id ? "selected" : ""}">
         <td>${r.id}</td>
         <td>${r.catLabel}</td>
         <td>${r.scenario}</td>
         <td>${r.expected}</td>
-        <td><span class="status-pill">${r.gate}</span></td>
+        <td><span class="status-text">${r.gate}</span></td>
       </tr>`
       )
       .join("");
+
+    tbody.querySelectorAll("tr").forEach((tr) => {
+      const selectRow = () => {
+        selectedUatId = selectedUatId === tr.dataset.uatId ? "" : tr.dataset.uatId;
+        tbody.querySelectorAll("tr").forEach((r) => {
+          r.classList.toggle("selected", r.dataset.uatId === selectedUatId);
+        });
+      };
+      tr.addEventListener("click", selectRow);
+      tr.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          selectRow();
+        }
+      });
+    });
   }
 
   function applyCompanyPersonalization(slug) {
@@ -383,59 +430,87 @@
     const verticalKey = rec ? rec.v : "payments_fintech";
     const vcfg = VERTICAL_CONFIG[verticalKey] || VERTICAL_CONFIG.payments_fintech;
 
-    const ctxTag = document.getElementById("context-tag");
     const ctxCo = document.getElementById("context-company");
     const ctxMeta = document.getElementById("context-meta");
-    const heroEyebrow = document.getElementById("hero-eyebrow");
+    const heroEyebrowText = document.getElementById("hero-eyebrow-text");
     const heroHeadline = document.getElementById("hero-headline");
     const heroLead = document.getElementById("hero-lead");
     const btnResume = document.getElementById("btn-tailored-resume");
+    const btnResumeLabel = document.getElementById("btn-tailored-resume-label");
+    const btnSecondary = document.getElementById("btn-secondary-cta");
+    const btnSecondaryLabel = document.getElementById("btn-secondary-label");
     const footerResume = document.getElementById("footer-resume-link");
-    const btnAudit = document.getElementById("btn-friction-audit");
+    const footerAuditRow = document.getElementById("footer-audit-row");
+    const footerAuditLink = document.getElementById("footer-audit-link");
     const casesHeading = document.getElementById("cases-heading");
 
     if (rec) {
-      document.title = `Prepared for ${rec.n} — Kavya Raigandhi | Business Analyst Proof-of-Work`;
-      ctxTag.textContent = "Prepared Specifically For";
-      ctxCo.textContent = `${rec.n} · ${rec.a}`;
-      ctxMeta.textContent = `${vcfg.label} · Target Role: ${rec.r}`;
-      heroEyebrow.textContent = `Tailored BA Brief for ${rec.n} · Mumbai, India (Immediate Joiner)`;
+      document.title = `Prepared for ${rec.n} — Kavya Raigandhi | Business Analyst`;
+      ctxCo.textContent = `Prepared for ${rec.n} · ${rec.a}`;
+      ctxMeta.textContent = `${vcfg.label} · Target role: ${rec.r}`;
+      heroEyebrowText.textContent = `Tailored BA brief for ${rec.n} · ${rec.r}`;
       heroHeadline.textContent = vcfg.heroHeadline;
-      heroLead.textContent = `Prepared for ${rec.n}'s Product & BA team — ${vcfg.heroLead}`;
-      casesHeading.textContent = `Most Relevant Case Studies for ${rec.n}`;
+      heroLead.textContent = vcfg.heroLead;
+      casesHeading.textContent = `Most relevant case studies for ${rec.n}`;
 
       const rHref = rec.rf || vcfg.resumeFile;
       btnResume.href = rHref;
-      btnResume.textContent = vcfg.resumeLabel;
+      btnResumeLabel.textContent = vcfg.resumeLabel;
       footerResume.href = rHref;
 
       if (rec.af) {
-        btnAudit.href = rec.af;
-        btnAudit.textContent = `Download 1-Page ${rec.n} Friction Audit (PDF)`;
-        btnAudit.classList.remove("hidden");
+        btnSecondary.href = rec.af;
+        btnSecondary.setAttribute("target", "_blank");
+        btnSecondary.setAttribute("rel", "noopener");
+        btnSecondaryLabel.textContent = "1-page friction audit (PDF)";
+        footerAuditLink.href = rec.af;
+        footerAuditLink.textContent = `1-page ${rec.n} friction audit (PDF)`;
+        footerAuditRow.classList.remove("hidden");
       } else {
-        btnAudit.classList.add("hidden");
+        btnSecondary.href = "#deliverables";
+        btnSecondary.removeAttribute("target");
+        btnSecondary.removeAttribute("rel");
+        btnSecondaryLabel.textContent = "Inspect BA deliverables";
+        footerAuditRow.classList.add("hidden");
       }
     } else {
-      document.title = "Kavya Raigandhi — Business Analyst & Product Associate | Live Proof-of-Work";
-      ctxTag.textContent = "Mumbai BA Proof-of-Work";
-      ctxCo.textContent = "Kavya Raigandhi · Immediate Joiner (<=15 Days)";
-      ctxMeta.textContent = "3.5 Yrs · Cloud Payments, IVR, HealthTech, HR Tech & Agile Scrum";
-      heroEyebrow.textContent = "Mumbai, India · Business Analyst & Product Associate";
-      heroHeadline.textContent = "Turning ambiguous business needs into clear specs, self-service flows, and calm releases.";
+      document.title = "Kavya Raigandhi — Business Analyst Proof-of-Work";
+      ctxCo.textContent = "Mumbai Business Analyst brief · Immediate joiner (\u226415 days)";
+      ctxMeta.textContent = "3.5 years · Cloud payments, IVR, HealthTech, HR tech, Agile Scrum";
+      heroEyebrowText.textContent = "Business Analyst and Product Associate · Mumbai";
+      heroHeadline.textContent = "Business Analyst for cloud payments, IVR routing, and Agile product delivery";
       heroLead.textContent =
-        "I have spent 3.5 years partnering with product leads, designers, and engineers across cloud digital payments (20,000+ monthly users), healthcare platforms, HR tech, and mobile AI—owning BRDs, FRDs, Figma wireframes, Jira user stories, and production UAT.";
-      casesHeading.textContent = "Selected Delivery Case Studies";
+        "Over 3.5 years across i3 Verticals and Pardy Panda Studios, I owned BRDs, FRDs, Figma wireframes, Jira user stories, and production UAT for cloud digital payments (20,000+ monthly users), healthcare platforms, HR tech, and mobile AI products.";
+      casesHeading.textContent = "Selected delivery case studies";
       btnResume.href = "resumes/Kavya_Raigandhi_Resume_Master_Polished.pdf";
-      btnResume.textContent = "Download Master Resume (PDF)";
+      btnResumeLabel.textContent = "Download master resume (PDF)";
       footerResume.href = "resumes/Kavya_Raigandhi_Resume_Master_Polished.pdf";
-      btnAudit.classList.add("hidden");
+      btnSecondary.href = "#deliverables";
+      btnSecondary.removeAttribute("target");
+      btnSecondary.removeAttribute("rel");
+      btnSecondaryLabel.textContent = "Inspect BA deliverables";
+      footerAuditRow.classList.add("hidden");
     }
 
     renderCaseStudies(verticalKey, rec ? rec.n : "");
   }
 
   function setupListeners() {
+    const navToggle = document.getElementById("nav-toggle");
+    const mobileMenu = document.getElementById("mobile-menu");
+    if (navToggle && mobileMenu) {
+      navToggle.addEventListener("click", () => {
+        const isHidden = mobileMenu.classList.toggle("hidden");
+        navToggle.setAttribute("aria-expanded", String(!isHidden));
+      });
+      mobileMenu.querySelectorAll("a").forEach((a) => {
+        a.addEventListener("click", () => {
+          mobileMenu.classList.add("hidden");
+          navToggle.setAttribute("aria-expanded", "false");
+        });
+      });
+    }
+
     document.querySelectorAll(".sim-btn").forEach((btn) => {
       btn.addEventListener("click", () => renderSimulator(btn.dataset.mode));
     });
@@ -443,7 +518,11 @@
     document.querySelectorAll(".tab-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
         const target = btn.dataset.tab;
-        document.querySelectorAll(".tab-btn").forEach((b) => b.classList.toggle("active", b === btn));
+        document.querySelectorAll(".tab-btn").forEach((b) => {
+          const active = b === btn;
+          b.classList.toggle("active", active);
+          b.setAttribute("aria-selected", String(active));
+        });
         document.querySelectorAll(".tab-panel").forEach((p) => {
           p.classList.toggle("active", p.id === `panel-${target}`);
         });
@@ -452,7 +531,11 @@
 
     document.querySelectorAll(".filter-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
-        document.querySelectorAll(".filter-btn").forEach((b) => b.classList.toggle("active", b === btn));
+        document.querySelectorAll(".filter-btn").forEach((b) => {
+          const active = b === btn;
+          b.classList.toggle("active", active);
+          b.setAttribute("aria-pressed", String(active));
+        });
         renderUatRows(btn.dataset.cat);
       });
     });
@@ -495,7 +578,7 @@
       else url.searchParams.delete("co");
       try {
         await navigator.clipboard.writeText(url.toString());
-        feedback.textContent = "Copied!";
+        feedback.textContent = "Link copied";
         setTimeout(() => {
           feedback.textContent = "";
         }, 2000);
